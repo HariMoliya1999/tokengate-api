@@ -1,0 +1,26 @@
+{
+  "name": "tokengate-api",
+  "version": "1.0.0",
+  "description": "REST API for managing API key issuance, validation, and rate limiting built with Express and JWT",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "jest --coverage"
+  },
+  "keywords": ["api", "jwt", "auth", "rate-limiting", "express", "nodejs"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.0",
+    "dotenv": "^16.0.3",
+    "uuid": "^9.0.0",
+    "express-rate-limit": "^6.7.0"
+  },
+  "devDependencies": {
+    "jest": "^29.5.0",
+    "supertest": "^6.3.3",
+    "nodemon": "^2.0.22"
+  }
+}
